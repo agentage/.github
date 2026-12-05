@@ -15,7 +15,7 @@ The shared memory layer for every AI — one markdown memory that Claude, ChatGP
 
 ### Clients & connectors
 
-- **[cli](https://github.com/agentage/cli)** - connect and manage your memory from the terminal
+- **[cli](https://github.com/agentage/cli)** - connect a machine and run extensions from the terminal
 - **[memory-core](https://github.com/agentage/memory-core)** - config-driven multi-vault engine
 - **[obsidian-sync](https://github.com/agentage/obsidian-sync)** - Obsidian plugin, your memory as plain markdown
 - **[obsidian-galaxy](https://github.com/agentage/obsidian-galaxy)** - see your vault as a 3D galaxy

@@ -35,4 +35,4 @@ Same recipe with `cover.html` and `--window-size=1128,191`.
 rsvg-convert -w 400 -h 400 icon-dark.svg > icon-dark.png
 ```
 
-`mark.png` is the rounded product mark derived from the landing repo's `packages/landing/public/logo.png` - the canonical logo source; copy from there, don't re-derive. Inter woff2 subsets included so the HTML renders offline.
+`mark.png` is the rounded product mark, first derived from the logo of the archived landing repo; it is now the canonical copy: copy from here, don't re-derive. Inter woff2 subsets included so the HTML renders offline.
